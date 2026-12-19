@@ -25,7 +25,7 @@ As filed with the U.S. Patent and Trademark Office (**Trademark Serial No. 50183
 
 ## Trademark, Patent & Licensing
 
-The **ANDING™ Button** is a licensable intellectual property component protected by patent-pending and trademark rights belonging to **Tara Alice Abydos / ANDING Global, LLC**. All marks, specifications, and visual assets in this repository are **not** open-source. Please read `TRADEMARK.md` before displaying or embedding the ANDING™ Button.
+The **ANDING™ Button** is a licensable intellectual property component protected by patent-pending and trademark rights belonging to **Tara Alice Abydos / ANDING Global, LLC**. All marks, specifications, and visual assets in this repository are **not** open-source. Please read `TRADEMARK.md` before displaying or embedding the ANDING™ Button. Master vector files are provided upon written authorization.
 
 ANDING™
 
