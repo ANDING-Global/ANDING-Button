@@ -24,7 +24,7 @@ Licensing & Inquiries
 
 For licensing, commercial embedding, or permission requests, please contact ANDING Global, LLC:
 
-Email: founder@andingglobal.com
+Email: andingglobal@gmail.com
 
 ANDING™
 
