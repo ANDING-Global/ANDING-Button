@@ -1,3 +1,4 @@
+![ANDING™ Button](ANDING_green_wordmark_high_resolution_transparent.jpg)
 # ANDING™ Button
 
 The **ANDING™ Button** is a universal, non-interactive, always-visible trust mark and seal—similar in role to the **UL mark**. Rather than prescribing a single rigid rulebook or requiring organizations to operate under a specific ANDING™ framework, it serves as the global visual signal that a host system represents itself as following whatever **responsible AI**, **Responsible Use of AI**, **safe AI**, **trustworthy AI**, **human-in-the-loop (HITL)**, and **AI governance** standards apply to its operation—whether established by regulators, national standards organizations, Congress, executive leadership, CEOs, or founders.
